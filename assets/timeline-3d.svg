@@ -1,38 +1,60 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 154" width="1200" height="154" fill="none">
-  <rect width="1200" height="154" rx="12" fill="#0D1117" stroke="#30363D" stroke-width="1"/>
-  <line x1="120" y1="70" x2="1080" y2="70" stroke="#30363D" stroke-width="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 176" width="1200" height="176" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="176" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B0F19"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="track" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="50%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+  </defs>
 
-  <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
-    <!-- 2024 -->
-    <g transform="translate(150,70)">
-      <circle r="7" fill="#0D1117" stroke="#8B949E" stroke-width="2"/>
-      <text y="-20" font-size="12.5" font-weight="600" fill="#8B949E">2024</text>
-      <text y="28" font-size="13" font-weight="600" fill="#F0F6FC">B.Tech CSE @ CMRCET</text>
-      <text y="46" font-size="11.5" fill="#6E7681">8.86 CGPA · Core CS &amp; DSA</text>
+  <rect width="1200" height="176" rx="16" fill="url(#bg)" stroke="#1E293B" stroke-width="1.2"/>
+
+  <!-- Progress rail -->
+  <line x1="140" y1="86" x2="1060" y2="86" stroke="#1E293B" stroke-width="4" stroke-linecap="round"/>
+  <line x1="140" y1="86" x2="1060" y2="86" stroke="url(#track)" stroke-width="4" stroke-linecap="round">
+    <animate attributeName="x2" from="140" to="1060" dur="1.8s" fill="freeze"/>
+  </line>
+
+  <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, sans-serif" text-anchor="middle">
+    <text x="600" y="32" font-size="11.5" font-weight="700" letter-spacing="2" fill="#94A3B8">MILESTONES &amp; GROWTH</text>
+
+    <g transform="translate(160,86)">
+      <circle r="10" fill="#0B0F19" stroke="#3B82F6" stroke-width="3"/>
+      <circle r="3.5" fill="#60A5FA"/>
+      <text y="-22" font-size="13" font-weight="700" fill="#93C5FD">2024</text>
+      <text y="32" font-size="13" font-weight="700" fill="#F8FAFC">B.Tech CSE @ CMRCET</text>
+      <text y="50" font-size="11.5" fill="#94A3B8">8.86 CGPA · DSA &amp; Foundations</text>
     </g>
-    <!-- 2025 -->
-    <g transform="translate(450,70)">
-      <circle r="7" fill="#0D1117" stroke="#8B949E" stroke-width="2"/>
-      <text y="-20" font-size="12.5" font-weight="600" fill="#8B949E">2025</text>
-      <text y="28" font-size="13" font-weight="600" fill="#F0F6FC">B2B Comp · 3rd Place</text>
-      <text y="46" font-size="11.5" fill="#6E7681">SQL · ML · Deloitte &amp; Tata Sims</text>
+
+    <g transform="translate(453,86)">
+      <circle r="10" fill="#0B0F19" stroke="#6366F1" stroke-width="3"/>
+      <circle r="3.5" fill="#818CF8"/>
+      <text y="-22" font-size="13" font-weight="700" fill="#C7D2FE">2025</text>
+      <text y="32" font-size="13" font-weight="700" fill="#F8FAFC">B2B Comp · 3rd Place</text>
+      <text y="50" font-size="11.5" fill="#94A3B8">SQL · ML · Deloitte &amp; Tata Sims</text>
     </g>
-    <!-- 2026 -->
-    <g transform="translate(750,70)">
-      <circle r="7" fill="#0D1117" stroke="#58A6FF" stroke-width="2.2"/>
-      <text y="-20" font-size="12.5" font-weight="600" fill="#58A6FF">2026</text>
-      <text y="28" font-size="13" font-weight="600" fill="#F0F6FC">Bowers AI · 2nd Runner-Up</text>
-      <text y="46" font-size="11.5" fill="#6E7681">150+ teams · 58+ Repos</text>
+
+    <g transform="translate(747,86)">
+      <circle r="10" fill="#0B0F19" stroke="#F59E0B" stroke-width="3"/>
+      <circle r="3.5" fill="#FBBF24"/>
+      <text y="-22" font-size="13" font-weight="700" fill="#FDE68A">2026</text>
+      <text y="32" font-size="13" font-weight="700" fill="#F8FAFC">Bowers AI · 2nd Runner-Up</text>
+      <text y="50" font-size="11.5" fill="#94A3B8">150+ teams · 58+ Repos Shipped</text>
     </g>
-    <!-- Now -->
-    <g transform="translate(1050,70)">
-      <circle r="8" fill="#3FB950" fill-opacity="0.2">
-        <animate attributeName="r" values="8;14;8" dur="2.8s" repeatCount="indefinite"/>
+
+    <g transform="translate(1040,86)">
+      <circle r="11" fill="#10B981" fill-opacity="0.22">
+        <animate attributeName="r" values="10;17;10" dur="2.6s" repeatCount="indefinite"/>
       </circle>
-      <circle r="6" fill="#3FB950"/>
-      <text y="-20" font-size="12.5" font-weight="600" fill="#3FB950">Now</text>
-      <text y="28" font-size="13" font-weight="600" fill="#F0F6FC">Intern @ Aethriz AI</text>
-      <text y="46" font-size="11.5" fill="#6E7681">3D Bio-Health · WebRTC · RLS</text>
+      <circle r="9" fill="#0B0F19" stroke="#10B981" stroke-width="3"/>
+      <circle r="3.8" fill="#34D399"/>
+      <text y="-22" font-size="13" font-weight="700" fill="#6EE7B7">Now</text>
+      <text y="32" font-size="13" font-weight="700" fill="#F8FAFC">Intern @ Aethriz AI</text>
+      <text y="50" font-size="11.5" fill="#94A3B8">3D Bio-Health · WebRTC · RLS</text>
     </g>
   </g>
 </svg>
