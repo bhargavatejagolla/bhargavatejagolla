@@ -1,18 +1,18 @@
 <div align="center">
 
-<!-- Animated Editorial Hero with Soft Aurora & Floating Glass Bento Cards -->
-<img src="./assets/hero-3d-core.svg" width="100%" alt="Golla Bhargava Teja" />
+<!-- Animated Aurora Hero with Floating Glass Bento Cards -->
+<img src="./assets/hero-aurora.svg" width="100%" alt="Golla Bhargava Teja" />
 
 <br/>
 
-<!-- Smooth Animated Tagline -->
+<!-- Crisp Non-Clipping Typing Tagline -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Inter&weight=600&size=18&duration=3200&pause=1100&color=93C5FD&center=true&vCenter=true&width=760&height=38&lines=Full-Stack+Developer+Intern+%40+Aethriz+AI+Healthcare+%26+Research;Engineering+Reliable+AI+Systems%2C+Computer+Vision+%26+3D+Web+Apps;Turning+Complex+Data+Into+Production-Grade+Software" alt="Tagline" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=93C5FD&center=true&vCenter=true&width=860&height=38&lines=Full-Stack+Developer+Intern+%40+Aethriz+AI;AI%2FML+Engineer+%C2%B7+Computer+Vision+%C2%B7+3D+Web+Apps;Shipping+Reliable%2C+Production-Ready+Software" alt="Tagline" />
 </a>
 
 <br/>
 
-<!-- Refined Action Buttons -->
+<!-- Clean Action Buttons -->
 <p align="center">
   <a href="https://my-portfolio-backend-zeta-gray.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-1E293B?style=for-the-badge&logo=vercel&logoColor=F8FAFC" alt="Portfolio"/></a>
   <a href="https://linkedin.com/in/golla-bhargava-teja"><img src="https://img.shields.io/badge/LinkedIn-1D4ED8?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
@@ -22,29 +22,29 @@
   <img src="https://komarev.com/ghpvc/?username=bhargavatejagolla&label=Views&color=334155&style=for-the-badge" alt="Profile Views"/>
 </p>
 
-<!-- Visual KPI Strip -->
-<img src="./assets/metrics-strip.svg" width="100%" alt="Key Metrics" />
+<!-- Glass KPI Metrics Strip -->
+<img src="./assets/metrics-glass.svg" width="100%" alt="Key Metrics" />
 
 </div>
 
 <br/>
-<img src="./assets/divider-pulse.svg" width="100%" alt="" />
+<img src="./assets/divider-subtle.svg" width="100%" alt="" />
 
 ### About &amp; Journey
 
 I'm a Computer Science undergraduate at **CMR College of Engineering & Technology** (2024–2028, **8.86 CGPA**) and a **Full-Stack Developer Intern at Aethriz AI Healthcare & Research**. I enjoy taking ambitious ideas from ML prototypes to **clean, production-ready web, mobile, and cloud systems**.
 
 <div align="center">
-  <img src="./assets/timeline-3d.svg" width="100%" alt="Milestones and Growth" />
+  <img src="./assets/timeline-aurora.svg" width="100%" alt="Milestones and Growth" />
 </div>
 
 <br/>
-<img src="./assets/divider-pulse.svg" width="100%" alt="" />
+<img src="./assets/divider-subtle.svg" width="100%" alt="" />
 
 ### Featured Work
 
 <div align="center">
-  <img src="./assets/projects-showcase-3d.svg" width="100%" alt="Featured Projects Showcase" />
+  <img src="./assets/projects-bento.svg" width="100%" alt="Featured Projects Showcase" />
 </div>
 
 <br/>
@@ -78,12 +78,12 @@ I'm a Computer Science undergraduate at **CMR College of Engineering & Technolog
 </div>
 
 <br/>
-<img src="./assets/divider-pulse.svg" width="100%" alt="" />
+<img src="./assets/divider-subtle.svg" width="100%" alt="" />
 
 ### Technical Stack
 
 <div align="center">
-  <img src="./assets/skills-visual.svg" width="100%" alt="Core Engineering Depth" />
+  <img src="./assets/skills-matrix.svg" width="100%" alt="Core Engineering Depth" />
 </div>
 
 <br/>
@@ -93,7 +93,7 @@ I'm a Computer Science undergraduate at **CMR College of Engineering & Technolog
 </div>
 
 <br/>
-<img src="./assets/divider-pulse.svg" width="100%" alt="" />
+<img src="./assets/divider-subtle.svg" width="100%" alt="" />
 
 ### 3D Contribution World &amp; Analytics
 
@@ -134,7 +134,7 @@ I'm a Computer Science undergraduate at **CMR College of Engineering & Technolog
 </div>
 
 <br/>
-<img src="./assets/divider-pulse.svg" width="100%" alt="" />
+<img src="./assets/divider-subtle.svg" width="100%" alt="" />
 
 ### Recognition &amp; Certifications
 
@@ -146,7 +146,7 @@ I'm a Computer Science undergraduate at **CMR College of Engineering & Technolog
 - **Udemy & Cambridge** — ML/DL & NLP Masterclass · LLM Engineering (RAG & AI Agents) · Cambridge English B1
 
 <br/>
-<img src="./assets/divider-pulse.svg" width="100%" alt="" />
+<img src="./assets/divider-subtle.svg" width="100%" alt="" />
 
 <div align="center">
   <sub>Golla Bhargava Teja · Hyderabad, India · Open to AI/ML &amp; Full-Stack Opportunities · <a href="mailto:bhargavatejagolla@gmail.com">bhargavatejagolla@gmail.com</a></sub>
