@@ -1,230 +1,178 @@
-<!--
-  ██████╗ ██╗      █████╗ ██╗   ██╗███████╗██████╗      ██████╗  ██████╗ ███╗   ██╗███████╗
-  ██╔══██╗██║     ██╔══██╗╚██╗ ██╔╝██╔════╝██╔══██╗    ██╔═══██╗██╔═══██╗████╗  ██║██╔════╝
-  ██████╔╝██║     ███████║ ╚████╔╝ █████╗  ██████╔╝    ██║   ██║██║   ██║██╔██╗ ██║█████╗  
-  ██╔═══╝ ██║     ██╔══██║  ╚██╔╝  ██╔══╝  ██╔══██╗    ██║   ██║██║   ██║██║╚██╗██║██╔══╝  
-  ██║     ███████╗██║  ██║   ██║   ███████╗██║  ██║    ╚██████╔╝╚██████╔╝██║ ╚████║███████╗
-  ╚═╝     ╚══════╝╚═╝  ╚═╝   ╚═╝   ╚══════╝╚═╝  ╚═╝     ╚═════╝  ╚═════╝ ╚═╝  ╚═══╝╚══════╝
--->
+<div align="center">
 
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" width="100%" alt="Mario Pixel Art Desk">
-</p>
+<!-- Bespoke Animated 3D Holographic Hero -->
+<img src="./assets/hero-3d-core.svg" width="100%" alt="Golla Bhargava Teja — 3D Holographic Hero" />
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF00FF,100:00E5FF&height=250&section=header&text=PLAYER%201%20READY...&fontSize=50&fontAlignY=35&animation=twinkling&fontColor=ffffff&desc=Building%20Intelligent%20Systems&descAlignY=55&descAlign=50" width="100%" alt="Glowing Header"/>
-</p>
+<br/>
 
-<h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=800&size=24&pause=800&color=00E5FF&center=true&vCenter=true&width=1000&height=60&lines=I'm+Bhargava+Teja+Golla;AI+%26+ML+Architect;Full-Stack+Innovator;Let's+Build+the+Future+🚀" alt="Typing SVG" />
-</h1>
-
-<p align="center">
-  <b>⭐ CLASS: AI ENGINEER</b> &nbsp;|&nbsp; <b>🎓 LEVEL: 2028</b> &nbsp;|&nbsp; <b>🏆 XP: 8.86 CGPA</b><br>
-  <i>“Building intelligent systems and leveling up the future.”</i>
-</p>
-
-<p align="center">
-  <a href="#"><img src="https://user-images.githubusercontent.com/74038190/221352968-ac6f7b24-ed9a-4d00-a045-710caa6fc834.gif" width="40"></a>
+<!-- Animated Neon Typing Tagline -->
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=20&duration=2800&pause=900&color=00E5FF&center=true&vCenter=true&width=820&height=42&lines=Full-Stack+Developer+Intern+%40+Aethriz+AI;Engineering+Neuro-Symbolic+AI+%26+3D+WebGL+Systems;58%2B+Repos+%C2%B7+Bowers+AI+Hackathon+2nd+Runner-Up+%C2%B7+8.86+CGPA;From+ML+Research+to+Kubernetes-Scaled+Production+Apps" alt="Typing Animation" />
 </a>
-  <a href="https://linkedin.com/in/golla-bhargava-teja"><img src="https://img.shields.io/badge/💼_LinkedIn-00E5FF?style=for-the-badge&logo=linkedin&logoColor=black" alt="LinkedIn"/></a>
-  <a href="mailto:bhargavatejagolla@gmail.com"><img src="https://img.shields.io/badge/📧_Email-FF0055?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://github.com/bhargavatejagolla"><img src="https://img.shields.io/badge/🐙_GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-  <img src="https://komarev.com/ghpvc/?username=bhargavatejagolla&label=👁️_Profile_Views&color=00FFCC&style=for-the-badge" alt="Profile Views" />
+
+<br/>
+
+<!-- Action & Social Badges -->
+<p align="center">
+  <a href="https://my-portfolio-backend-zeta-gray.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-050811?style=for-the-badge&logo=vercel&logoColor=00E5FF" alt="Portfolio"/></a>
+  <a href="https://linkedin.com/in/golla-bhargava-teja"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://www.codechef.com/users/bhargavatejago"><img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef"/></a>
+  <a href="mailto:bhargavatejagolla@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://my-portfolio-backend-zeta-gray.vercel.app/Bhargava%20Teja-resume.pdf"><img src="https://img.shields.io/badge/Resume_PDF-00C896?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Resume"/></a>
+  <img src="https://komarev.com/ghpvc/?username=bhargavatejagolla&label=Views&color=7C3AED&style=for-the-badge" alt="Profile Views"/>
 </p>
 
-<!-- DIVIDER 1 -->
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="Fading Line Divider" />
-</p>
+<!-- Animated HUD KPI Metrics Strip -->
+<img src="./assets/metrics-strip.svg" width="100%" alt="Key Engineering Metrics" />
 
-<!-- TWO‑COLUMN: ABOUT + STATS -->
-<table width="100%" style="border-collapse: collapse; border: none; background: transparent;">
-  <tr>
-    <td width="48%" valign="top" style="padding: 15px; border: 2px solid #FF00FF; border-radius: 12px; background: rgba(255,0,255,0.05);">
-      <h3 align="center">
-        <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Scroll.png" width="30" align="center" /> 📜 Quest Log
-      </h3>
-      <ul>
-        <li><strong>🎓 Education:</strong> B.Tech in CSE @ CMR College of Engineering (CGPA: <span style="color:#00E5FF;">8.86</span>)</li>
-        <li><strong>👨‍💻 Designation:</strong> AI &amp; ML Engineer · Data Science Enthusiast</li>
-        <li><strong>🎯 Main Objective:</strong> Applying computational techniques to real-world problems.</li>
-        <li><strong>🧠 Focus Areas:</strong> Machine Learning, Deep Learning, Data Science, DSA</li>
-      </ul>
-      <br>
-      <p align="center">
-        <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=synthwave" alt="Daily Quote" />
-      </p>
-    </td>
-    <td width="4%" style="border: none; background: transparent;"></td>
-    <td width="48%" align="center" valign="top" style="padding: 15px; border: 2px solid #00E5FF; border-radius: 12px; background: rgba(0,229,255,0.05);">
-      <h3 align="center">
-        <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Chart%20Increasing.png" width="30" align="center" /> 📊 Player Stats
-      </h3>
-      <img src="https://user-images.githubusercontent.com/74038190/221352987-68da234d-4d62-4e9d-9d7f-098dc657c2dc.gif" width="150" align="right" alt="3D Stats" />
-      <img src="https://github-readme-stats.vercel.app/api?username=bhargavatejagolla&show_icons=true&theme=synthwave&hide_border=true&bg_color=0D1117&rank_icon=github&include_all_commits=true" alt="GitHub Stats" width="100%" />
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhargavatejagolla&layout=compact&theme=synthwave&hide_border=true&bg_color=0D1117" alt="Top Languages" width="100%" />
-    </td>
-  </tr>
-</table>
+</div>
 
-<!-- DIVIDER 2 -->
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212744287-14f66c13-5458-40dc-9244-8ff533fc8f4a.gif" width="100%" alt="Cat & Mouse Divider" />
-</p>
+<br/>
+<img src="./assets/divider-pulse.svg" width="100%" alt="Divider" />
 
-<!-- TECH STACK -->
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=700&size=24&pause=1000&color=FF00FF&center=true&vCenter=true&width=500&height=40&lines=🎒+INVENTORY+(TECH+STACK)" alt="Tech Stack" />
-</p>
-<table width="100%" style="border: none; background: transparent;">
-  <tr>
-    <td width="20%" align="center" valign="middle" style="border: none; background: transparent;">
-       <img src="https://user-images.githubusercontent.com/74038190/219923809-b86dc415-a0c2-4a38-bc88-ad6cf06395a8.gif" width="80%" alt="Tech Stack Floating">
-    </td>
-    <td width="60%" align="center" valign="middle" style="border: none; background: transparent;">
-      <div align="center">
-        <br>
-        <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Keyboard.png" width="35" align="center" title="Languages" />&nbsp;
-        <img src="https://skillicons.dev/icons?i=python,c,java,html,css,mysql,postgres" align="center"/><br><br>
-        <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png" width="35" align="center" title="AI & Data Science" />&nbsp;
-        <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn" align="center"/><br><br>
-        <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Wrench.png" width="35" align="center" title="Tools & Hardware" />&nbsp;
-        <img src="https://skillicons.dev/icons?i=vscode,github,git,arduino" align="center"/>
-        <br>
-      </div>
-    </td>
-    <td width="20%" align="center" valign="middle" style="border: none; background: transparent;">
-       <img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/af212da4-8588-4d7c-8400-16e56f2746a0" width="80%" alt="Floating Work Structure">
-    </td>
-  </tr>
-</table>
+## ⚡ About Me
 
-<!-- PACMAN DIVIDER -->
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" width="100%" alt="Pacman" />
-</p>
+```yaml
+name:         Golla Bhargava Teja
+role:         Full-Stack Developer Intern @ Aethriz AI Healthcare & Research (Oct 2026 – Jan 2027)
+education:    B.Tech CSE @ CMR College of Engineering & Technology (2024–2028) · CGPA 8.86 / 10
+location:     Hyderabad / Sangareddy, Telangana, India
+specialties:  [Neuro-Symbolic AI, Computer Vision, 3D WebGL, LLM Systems, Cloud & Security]
+highlights:
+  - 2nd Runner-Up @ Bowers School of Entrepreneurship AI Hackathon (T-Hub, 150+ teams, 2026)
+  - 3rd Place @ B2B Innovation Competition (CMRCET, 2025)
+  - 58+ Public Repositories · 64+ Certifications
+open_to:      High-impact AI/ML, Software Engineering & Full-Stack Internships / Collaborations
+```
 
-<!-- STREAK & SNAKE ANIMATION -->
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=700&size=24&pause=1000&color=00E5FF&center=true&vCenter=true&width=700&height=40&lines=🔥+STREAK+MINER+%26+SNAKE+SYSTEM" alt="Streak Miner" />
-</p>
-<table width="100%" style="border: none; background: transparent;">
-  <tr>
-    <td width="20%" align="center" valign="middle" style="border: none; background: transparent;">
-      <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Alien%20Monster.png" width="80%" alt="Alien Monster" />
-    </td>
-    <td width="60%" align="center" valign="middle" style="border: none; background: transparent;">
-      <img src="https://github-readme-streak-stats.herokuapp.com/?user=bhargavatejagolla&theme=synthwave&hide_border=true&background=0D1117" alt="GitHub Streak" width="100%" />
-    </td>
-    <td width="20%" align="center" valign="middle" style="border: none; background: transparent;">
-      <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Pick.png" width="80%" alt="Pickaxe Mining" />
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <img src="./assets/architecture-3d.svg" width="100%" alt="End-to-End 3D Engineering Architecture" />
+</div>
 
-<br>
+<br/>
+<img src="./assets/divider-pulse.svg" width="100%" alt="Divider" />
 
-<p align="center">
-  <b>🐍 The Snake is eating the contribution graph!</b><br>
-</p>
-<p align="center">
+## 🚀 Flagship Projects
+
+| Project | Highlights & Impact | Stack | Link |
+| :--- | :--- | :--- | :---: |
+| **[Aethriz-ai-work](https://github.com/bhargavatejagolla/Aethriz-ai-work)** | Bio-health AI platform with **dual male/female 3D anatomy atlases** (3,000+ & 2,234 streamed `.bin.gz` meshes), **26-language** engine, clinician verification & WebRTC video calls. | `Next.js 16` `Three.js` `Supabase RLS` `WebRTC` | [![Live](https://img.shields.io/badge/Live-00E5FF?style=flat-square&logo=vercel&logoColor=black)](https://aethriz-ai-work.vercel.app/) |
+| **[medisentry](https://github.com/bhargavatejagolla/medisentry)** | Neuro-symbolic medication safety platform (**ZENITH '26 HC-04**). Calibrated ML resolver (**0.9893** unseen acc) + deterministic rules (**0.9675 ± 0.0136** 5-seed holdout), 4 portals & RLS. | `FastAPI` `PostgreSQL` `Next.js 16` `scikit-learn` | [![Repo](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github)](https://github.com/bhargavatejagolla/medisentry) |
+| **[Laminar](https://github.com/bhargavatejagolla/Laminar)** | Smart-city AI OS combining **YOLOv8/11** multi-stream vision, Green Wave emergency routing, Flood Intelligence, Resonance structural monitoring & AEGIS protocols. | `FastAPI` `R3F` `YOLOv8/11` `OpenCV` `Groq` | [![Repo](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github)](https://github.com/bhargavatejagolla/Laminar) |
+| **[Kairos](https://github.com/bhargavatejagolla/Kairos)** | Autonomous AI SRE correlating logs & deployments with **Groq Llama 3**, **pgvector** incident memory, Celery/Redis workers & **Kubernetes (k3d/Kustomize + HPA)**. | `FastAPI` `Celery` `pgvector` `K8s` `React 19` | [![Repo](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github)](https://github.com/bhargavatejagolla/Kairos) |
+| **[ResumePilotAI](https://github.com/bhargavatejagolla/ResumePilotAI)** | Zero-hallucination resume tailoring engine with metric truth guards, ChromaDB embeddings, **LangGraph** orchestration & Playwright 1-page PDF (**52 unit tests**). | `FastAPI` `LangGraph` `ChromaDB` `Playwright` | [![Repo](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github)](https://github.com/bhargavatejagolla/ResumePilotAI) |
+| **[localpulse](https://github.com/bhargavatejagolla/localpulse)** | Real-time civic app (**DevFusion 3.O**) with **Gemini Vision** triage, **PostGIS `ST_DWithin`** radius clustering, duplicate detection, Realtime alerts & gamification. | `Expo` `Supabase` `PostGIS` `Gemini AI` | [![Repo](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github)](https://github.com/bhargavatejagolla/localpulse) |
+| **[AgentBaazar-cloud](https://github.com/bhargavatejagolla/AgentBaazar-cloud)** | Decentralized AI agent marketplace & **x402 micropayment rail** on **Algorand TestNet (USDC)** with sub-second settlement, live API oracles & multi-agent workflows. | `Hono` `React 18` `Algorand` `x402` `Groq` | [![Repo](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github)](https://github.com/bhargavatejagolla/AgentBaazar-cloud) |
+
+<details>
+  <summary><b>🔬 Expand Engineering Deep Dives (Architecture & Metrics)</b></summary>
+  <br/>
+  <ul>
+    <li><b>Aethriz AI:</b> Dual-atlas progressive streaming (<code>female-atlas.json</code> + <code>atlas.json</code>), sex-specific visibility registry, AI food/health scanning Edge Functions, and role-based Patient / Doctor / Admin portals.</li>
+    <li><b>MediSentry:</b> Strict separation of Interface, Core Rules, Data/ML &amp; Tests · TF-IDF char_wb + LinearSVC + Platt calibration (ECE <code>0.0045</code>, Brier <code>0.0085</code>) · Zero LLM-generated safety alerts · Mandatory OCR pharmacist verification gate.</li>
+    <li><b>Laminar:</b> Real-time multi-camera inference, Eulerian Video Magnification (EVM) structural resonance tracking, HSV morphological flood segmentation, and SMTP emergency escalation.</li>
+    <li><b>Kairos:</b> Event-driven async RCA pipeline, cosine similarity runbook retrieval via <code>pgvector</code>, GitHub Actions CI/CD pushing immutable images to GHCR, and HPA scaling past 70% CPU.</li>
+  </ul>
+</details>
+
+<br/>
+<div align="center">
+  <a href="https://github.com/bhargavatejagolla?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore_All_58%2B_Repositories-050811?style=for-the-badge&logo=github&logoColor=00E5FF" alt="Explore All Repos"/>
+  </a>
+</div>
+
+<br/>
+<img src="./assets/divider-pulse.svg" width="100%" alt="Divider" />
+
+## 🛠️ Tech Arsenal
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=python,ts,js,c,java,postgres,supabase,fastapi,nextjs,react,tailwind,threejs,vite,redis,docker,kubernetes,githubactions,pytorch,tensorflow,sklearn,opencv,git,vercel&perline=8&theme=dark" alt="Tech Stack Icons" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://img.shields.io/badge/YOLOv8%2F11-00FFFF?style=flat-square&logo=yolo&logoColor=black" alt="YOLOv8/11"/>
+  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangGraph"/>
+  <img src="https://img.shields.io/badge/Groq-F55036?style=flat-square&logoColor=white" alt="Groq"/>
+  <img src="https://img.shields.io/badge/Gemini_AI-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini"/>
+  <img src="https://img.shields.io/badge/pgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="pgvector"/>
+  <img src="https://img.shields.io/badge/PostGIS-3ECF8E?style=flat-square&logo=supabase&logoColor=white" alt="PostGIS"/>
+  <img src="https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white" alt="Celery"/>
+  <img src="https://img.shields.io/badge/Hono-E36002?style=flat-square&logo=hono&logoColor=white" alt="Hono"/>
+  <img src="https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white" alt="Expo"/>
+  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" alt="Playwright"/>
+  <img src="https://img.shields.io/badge/Algorand_x402-000000?style=flat-square&logo=algorand&logoColor=00E5FF" alt="Algorand"/>
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI"/>
+</div>
+
+<br/>
+<img src="./assets/divider-pulse.svg" width="100%" alt="Divider" />
+
+## 🧊 3D Contribution World & Snake
+
+<div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bhargavatejagolla/bhargavatejagolla/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bhargavatejagolla/bhargavatejagolla/output/github-contribution-grid-snake.svg">
-    <img alt="Please run the GitHub Action to generate this snake animation!" src="https://raw.githubusercontent.com/bhargavatejagolla/bhargavatejagolla/output/github-contribution-grid-snake.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-rainbow.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-gitblock.svg" />
+    <img alt="3D Contribution Graph" src="./profile-3d-contrib/profile-night-rainbow.svg" width="95%" />
   </picture>
-</p>
+</div>
 
-<!-- DIVIDER 4 -->
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="100%" alt="Gradient Line Divider" />
-</p>
+<br/>
 
-<!-- ACTIVITY GRAPH -->
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=700&size=24&pause=1000&color=FF00FF&center=true&vCenter=true&width=600&height=40&lines=🕹️+TELEMETRY+(ACTIVITY)" alt="Activity Graph" />
-</p>
-<p align="center">
-  <img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/0b335028-1d3d-4ee5-b5b3-a373d499be7e" width="25%" align="left" alt="Cool Stats Laptop" />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=bhargavatejagolla&bg_color=0D1117&color=FF00FF&line=00E5FF&point=FFFFFF&area=true&hide_border=true" width="70%" alt="Activity Graph" />
-</p>
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bhargavatejagolla/bhargavatejagolla/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bhargavatejagolla/bhargavatejagolla/output/github-contribution-grid-snake.svg" />
+    <img alt="Contribution Snake Animation" src="https://raw.githubusercontent.com/bhargavatejagolla/bhargavatejagolla/output/github-contribution-grid-snake.svg" width="95%" />
+  </picture>
+</div>
 
-<!-- DIVIDER 5 -->
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="Fading Line Divider" />
-</p>
+<br/>
+<img src="./assets/divider-pulse.svg" width="100%" alt="Divider" />
 
-<!-- MAIN QUESTS (FEATURED PROJECTS) -->
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=700&size=24&pause=1000&color=00E5FF&center=true&vCenter=true&width=500&height=40&lines=⚔️+MAIN+QUESTS" alt="Main Quests" />
-</p>
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212751818-13da6fd2-27ca-45c4-9c64-3940ccfa6fd3.gif" width="250" alt="Pro Coder" />
-</p>
-<table width="100%" style="border-collapse: collapse; border: none; background: transparent;">
-  <tr>
-    <td width="50%" style="padding: 15px; border: 2px solid #FF00FF; border-radius: 12px; background: rgba(255,0,255,0.05);">
-      <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Camera%20with%20Flash.png" width="40" align="right" />
-      <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=700&size=16&pause=1000&color=FF00FF&center=false&vCenter=true&width=300&height=30&lines=🤖+LAMINAR+–+AI+Vision" alt="LAMINAR" /><br>
-      Developed an AI-based vision monitoring system. Designed backend architecture to manage camera services, worker lifecycle, and frame ingestion pipelines.<br>
-      <i><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Symbols/Blue%20Circle.png" width="15" /> Python · Computer Vision · AI</i>
-    </td>
-    <td width="50%" style="padding: 15px; border: 2px solid #00E5FF; border-radius: 12px; background: rgba(0,229,255,0.05);">
-      <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Magnifying%20Glass%20Tilted%20Right.png" width="40" align="right" />
-      <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=700&size=16&pause=1000&color=00E5FF&center=false&vCenter=true&width=350&height=30&lines=🧠+Deep+Learning+Models" alt="Deep Learning Model Development" /><br>
-      Implemented deep learning models and neural network experiments. Explored training workflows, data preprocessing, and optimization techniques.<br>
-      <i><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Symbols/Purple%20Circle.png" width="15" /> Python · Neural Networks · Colab</i>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" style="padding: 15px; border: 2px solid #00E5FF; border-radius: 12px; background: rgba(0,229,255,0.05);">
-      <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png" width="40" align="right" />
-      <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=700&size=16&pause=1000&color=00E5FF&center=false&vCenter=true&width=300&height=30&lines=📊+Data+Analytics+Simulation" alt="Data Analytics Simulation" /><br>
-      Completed Data Analytics Job Simulations for <b>Deloitte</b> &amp; <b>Tata</b> (Forage, 2025). Built foundational knowledge in data visualization and GenAI analytics.<br>
-      <i><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Symbols/Purple%20Circle.png" width="15" /> Power BI · Data Science</i>
-    </td>
-    <td width="50%" style="padding: 15px; border: 2px solid #FF00FF; border-radius: 12px; background: rgba(255,0,255,0.05);">
-      <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Seedling.png" width="40" align="right" />
-      <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=700&size=16&pause=1000&color=FF00FF&center=false&vCenter=true&width=300&height=30&lines=🌱+Automatic+Plant+Watering" alt="Smart Plant" /><br>
-      Designed an automated irrigation system using Arduino sensors. Implemented soil moisture monitoring to trigger automatic watering and improve water efficiency.<br>
-      <i><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Symbols/Blue%20Circle.png" width="15" /> Arduino · IoT</i>
-    </td>
-  </tr>
-</table>
+## 📊 Telemetry & Trophies
 
-<!-- DIVIDER 7 -->
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212744287-14f66c13-5458-40dc-9244-8ff533fc8f4a.gif" width="100%" alt="Cat & Mouse Divider" />
-</p>
+<div align="center">
 
-<!-- SIDE QUESTS (CERTIFICATES) -->
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=700&size=24&pause=1000&color=00E5FF&center=true&vCenter=true&width=500&height=40&lines=📜+SIDE+QUESTS+(CERTIFICATES)" alt="Certificates" />
-</p>
-<p align="center">
-  🎖️ <b>CodeChef:</b> Data Structures &amp; Algorithms, Python Programming, SQL for Data Analysis<br>
-  🎖️ <b>Cisco Networking Academy:</b> Introduction to Modern AI &amp; Data Science (2026)<br>
-  🎖️ <b>Udemy:</b> Power BI, Machine Learning &amp; Data Science<br>
-  🎖️ <b>Language:</b> Cambridge English Qualification – B1 Level
-</p>
+<img src="https://github-profile-trophy.vercel.app/?username=bhargavatejagolla&theme=radical&no-frame=true&no-bg=true&row=1&column=6&margin-w=10" width="96%" alt="GitHub Trophies" />
 
-<!-- DIVIDER 6 -->
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="100%" alt="Gradient Line Divider" />
-</p>
+<br/><br/>
 
-<!-- ROBOT DANCE PARTY / FOOTER -->
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=700&size=24&pause=1000&color=FF00FF&center=true&vCenter=true&width=500&height=40&lines=🤖+PLAYER+1+HUB" alt="Player 1 Hub" />
-</p>
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284068-b4ee9a5c-331c-4d18-9481-53dd6b9debd5.gif" width="200" alt="Code the cool stuff" />
-</p>
-<p align="center">
-  <i>⚡ “The best way to predict the future is to build it.” – Alan Kay</i>
-</p>
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF00FF,100:00E5FF&height=100&section=footer" width="100%" alt="Glowing Footer"/>
-</p>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=bhargavatejagolla&show_icons=true&hide_border=true&bg_color=050811&title_color=00E5FF&icon_color=FF2E93&text_color=C9D1D9&include_all_commits=true" alt="GitHub Stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhargavatejagolla&layout=compact&hide_border=true&bg_color=050811&title_color=00E5FF&text_color=C9D1D9&langs_count=8" alt="Top Languages" />
 
+<br/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=bhargavatejagolla&hide_border=true&background=050811&stroke=1E293B&ring=00E5FF&fire=FF2E93&currStreakLabel=00E5FF&sideLabels=C9D1D9&dates=8B949E" alt="GitHub Streak" />
+
+<br/><br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=bhargavatejagolla&bg_color=050811&color=C9D1D9&line=00E5FF&point=FF2E93&area=true&hide_border=true&area_color=7C3AED" width="96%" alt="Activity Graph" />
+
+</div>
+
+<br/>
+<img src="./assets/divider-pulse.svg" width="100%" alt="Divider" />
+
+## 🏆 Awards & Certifications
+
+- **🥇 Bowers School of Entrepreneurship AI Hackathon (2026)** — *2nd Runner-Up* among **150+ teams** (T-Hub, Hyderabad)
+- **🥉 B2B Innovation Competition (2025)** — *3rd Place* @ CMR College of Engineering & Technology
+- **🎓 CodeChef** — Data Structures & Algorithms Roadmap · SQL for Data Analysis · Data Analysis using Python
+- **🌐 Cisco Networking Academy (2026)** — Introduction to Modern AI & Data Science
+- **💼 Forage Job Simulations (2025)** — Deloitte Data Analytics · Tata GenAI Powered Data Analytics
+- **📜 Udemy & Cambridge** — ML/DL & NLP Masterclass · LLM Engineering (RAG & AI Agents) · Cambridge English B1
+
+---
+
+<div align="center">
+
+<sub><i>“The best way to predict the future is to build it.” — Alan Kay</i></sub>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF2E93,50:7C3AED,100:00E5FF&height=120&section=footer&animation=twinkling" width="100%" alt="Animated Footer" />
+
+</div>

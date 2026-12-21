@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050811"/>
+      <stop offset="50%" stop-color="#0A1224"/>
+      <stop offset="100%" stop-color="#050811"/>
+    </linearGradient>
+    <linearGradient id="cyanPink" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00E5FF"/>
+      <stop offset="50%" stop-color="#7C3AED"/>
+      <stop offset="100%" stop-color="#FF2E93"/>
+    </linearGradient>
+    <linearGradient id="cubeTop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0.18"/>
+    </linearGradient>
+    <linearGradient id="cubeLeft" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="cubeRight" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#0A1224" stop-opacity="0.6"/>
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.35"/>
+      <stop offset="60%" stop-color="#7C3AED" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#050811" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blurGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3.2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="clip">
+      <rect width="1200" height="340" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#clip)">
+    <!-- Deep space background -->
+    <rect width="1200" height="340" fill="url(#bg)"/>
+
+    <!-- Ambient glow orbs -->
+    <circle cx="940" cy="170" r="210" fill="url(#glowCyan)">
+      <animate attributeName="r" values="195;230;195" dur="6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="220" cy="120" r="170" fill="url(#glowCyan)" opacity="0.45">
+      <animate attributeName="opacity" values="0.3;0.55;0.3" dur="7s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- 3D Perspective floor grid -->
+    <g stroke="#00E5FF" stroke-opacity="0.14" stroke-width="1">
+      <line x1="0" y1="250" x2="1200" y2="250"/>
+      <line x1="0" y1="270" x2="1200" y2="270"/>
+      <line x1="0" y1="296" x2="1200" y2="296"/>
+      <line x1="0" y1="328" x2="1200" y2="328"/>
+      <line x1="600" y1="250" x2="40" y2="340"/>
+      <line x1="600" y1="250" x2="210" y2="340"/>
+      <line x1="600" y1="250" x2="390" y2="340"/>
+      <line x1="600" y1="250" x2="560" y2="340"/>
+      <line x1="600" y1="250" x2="730" y2="340"/>
+      <line x1="600" y1="250" x2="900" y2="340"/>
+      <line x1="600" y1="250" x2="1080" y2="340"/>
+      <line x1="600" y1="250" x2="1200" y2="310"/>
+    </g>
+
+    <!-- Horizon scan beam -->
+    <line x1="0" y1="250" x2="1200" y2="250" stroke="url(#cyanPink)" stroke-width="2" opacity="0.7" filter="url(#blurGlow)"/>
+    <rect x="-180" y="248" width="180" height="4" fill="#00E5FF" opacity="0.9">
+      <animate attributeName="x" values="-180;1200" dur="4.2s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Starfield / drifting particles -->
+    <g fill="#B8E8FF">
+      <circle cx="80" cy="52" r="1.4" opacity="0.6"><animate attributeName="opacity" values="0.2;0.9;0.2" dur="3.1s" repeatCount="indefinite"/></circle>
+      <circle cx="240" cy="36" r="1.1" opacity="0.5"><animate attributeName="opacity" values="0.15;0.8;0.15" dur="4.2s" repeatCount="indefinite"/></circle>
+      <circle cx="430" cy="64" r="1.5" opacity="0.7"><animate attributeName="opacity" values="0.25;1;0.25" dur="2.8s" repeatCount="indefinite"/></circle>
+      <circle cx="620" cy="42" r="1.2" opacity="0.5"><animate attributeName="opacity" values="0.2;0.85;0.2" dur="3.8s" repeatCount="indefinite"/></circle>
+      <circle cx="760" cy="80" r="1.6" opacity="0.7"><animate attributeName="opacity" values="0.2;0.95;0.2" dur="3.3s" repeatCount="indefinite"/></circle>
+      <circle cx="1110" cy="62" r="1.5" opacity="0.6"><animate attributeName="opacity" values="0.1;0.9;0.1" dur="4.5s" repeatCount="indefinite"/></circle>
+      <circle cx="1050" cy="220" r="1.3" opacity="0.5"><animate attributeName="opacity" values="0.2;0.85;0.2" dur="2.9s" repeatCount="indefinite"/></circle>
+      <circle cx="140" cy="210" r="1.2" opacity="0.5"><animate attributeName="opacity" values="0.15;0.75;0.15" dur="3.7s" repeatCount="indefinite"/></circle>
+    </g>
+
+    <!-- Left HUD text -->
+    <g font-family="Segoe UI, Ubuntu, -apple-system, BlinkMacSystemFont, monospace">
+      <!-- Status pill -->
+      <rect x="64" y="54" width="290" height="28" rx="14" fill="#0F1D33" stroke="#00E5FF" stroke-opacity="0.55" stroke-width="1"/>
+      <circle cx="82" cy="68" r="4.5" fill="#00FFA3">
+        <animate attributeName="opacity" values="1;0.35;1" dur="1.8s" repeatCount="indefinite"/>
+      </circle>
+      <text x="96" y="72.5" font-size="11.5" font-weight="600" letter-spacing="1.4" fill="#C9F3FF">ONLINE · AETHRIZ AI INTERN</text>
+
+      <!-- Main 3D-layered headline -->
+      <text x="67" y="143" font-size="54" font-weight="800" fill="#7C3AED" opacity="0.38" letter-spacing="0.5">Golla Bhargava Teja</text>
+      <text x="64" y="140" font-size="54" font-weight="800" fill="#FFFFFF" letter-spacing="0.5">Golla Bhargava Teja</text>
+
+      <!-- Accent bar -->
+      <rect x="64" y="156" width="260" height="4" rx="2" fill="url(#cyanPink)">
+        <animate attributeName="width" values="220;320;220" dur="5s" repeatCount="indefinite"/>
+      </rect>
+
+      <!-- Subtitle -->
+      <text x="64" y="190" font-size="18.5" font-weight="500" fill="#B8E8FF" letter-spacing="0.6">AI/ML Engineer  ·  Full-Stack Systems Builder  ·  3D &amp; WebGL</text>
+      <text x="64" y="218" font-size="13.5" fill="#8B9DC3" letter-spacing="0.5">B.Tech CSE '28 @ CMRCET (8.86 CGPA)  ·  Bowers AI Hackathon 2nd Runner-Up</text>
+
+      <!-- Bottom telemetry tags -->
+      <text x="64" y="294" font-size="11" fill="#00E5FF" opacity="0.85" letter-spacing="1.6">SYS://NEURO-SYMBOLIC-AI   ·   3D-ANATOMY-ATLAS   ·   K8S-AUTONOMOUS-SRE   ·   X402-ALGORAND</text>
+    </g>
+
+    <!-- Right side: Animated 3D Holographic Isometric Core -->
+    <g transform="translate(940, 162)">
+      <!-- Outer orbital ring 1 -->
+      <ellipse cx="0" cy="0" rx="135" ry="44" stroke="#00E5FF" stroke-opacity="0.45" stroke-width="1.3" stroke-dasharray="10 6" transform="rotate(-18)">
+        <animateTransform attributeName="transform" type="rotate" from="-18" to="342" dur="22s" repeatCount="indefinite"/>
+      </ellipse>
+      <!-- Outer orbital ring 2 -->
+      <ellipse cx="0" cy="0" rx="122" ry="38" stroke="#FF2E93" stroke-opacity="0.4" stroke-width="1.2" stroke-dasharray="6 8" transform="rotate(24)">
+        <animateTransform attributeName="transform" type="rotate" from="24" to="-336" dur="18s" repeatCount="indefinite"/>
+      </ellipse>
+
+      <!-- Orbiting glowing satellite node 1 -->
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="8s" repeatCount="indefinite"/>
+        <circle cx="128" cy="0" r="4.5" fill="#00E5FF" filter="url(#blurGlow)"/>
+      </g>
+      <!-- Orbiting glowing satellite node 2 -->
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="180" to="-180" dur="10s" repeatCount="indefinite"/>
+        <circle cx="106" cy="0" r="4" fill="#FF2E93" filter="url(#blurGlow)"/>
+      </g>
+
+      <!-- Floating 3D Isometric Cube Stack -->
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,-8;0,8;0,-8" dur="4.2s" repeatCount="indefinite"/>
+
+        <!-- Outer wireframe cube -->
+        <polygon points="0,-78 68,-39 68,39 0,78 -68,39 -68,-39" fill="none" stroke="url(#cyanPink)" stroke-width="1.5" opacity="0.65"/>
+        <line x1="0" y1="0" x2="0" y2="-78" stroke="#00E5FF" stroke-opacity="0.35" stroke-width="1"/>
+        <line x1="0" y1="0" x2="68" y2="39" stroke="#00E5FF" stroke-opacity="0.35" stroke-width="1"/>
+        <line x1="0" y1="0" x2="-68" y2="39" stroke="#00E5FF" stroke-opacity="0.35" stroke-width="1"/>
+
+        <!-- Inner solid translucent 3D cube -->
+        <polygon points="0,-48 42,-24 0,0 -42,-24" fill="url(#cubeTop)" stroke="#00E5FF" stroke-width="1.6"/>
+        <polygon points="-42,-24 0,0 0,48 -42,24" fill="url(#cubeLeft)" stroke="#7C3AED" stroke-width="1.4"/>
+        <polygon points="42,-24 0,0 0,48 42,24" fill="url(#cubeRight)" stroke="#00E5FF" stroke-width="1.4"/>
+
+        <!-- Center AI core pulse -->
+        <circle cx="0" cy="0" r="9" fill="#00E5FF" filter="url(#blurGlow)">
+          <animate attributeName="r" values="7;11;7" dur="2.2s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="0.8;1;0.8" dur="2.2s" repeatCount="indefinite"/>
+        </circle>
+        <circle cx="0" cy="0" r="3.5" fill="#FFFFFF"/>
+
+        <!-- Vertex nodes -->
+        <circle cx="0" cy="-78" r="3" fill="#00E5FF"/>
+        <circle cx="68" cy="-39" r="3" fill="#7C3AED"/>
+        <circle cx="68" cy="39" r="3" fill="#FF2E93"/>
+        <circle cx="0" cy="78" r="3" fill="#00E5FF"/>
+        <circle cx="-68" cy="39" r="3" fill="#7C3AED"/>
+        <circle cx="-68" cy="-39" r="3" fill="#FF2E93"/>
+      </g>
+    </g>
+
+    <!-- Crisp neon border -->
+    <rect x="1" y="1" width="1198" height="338" rx="17" stroke="url(#cyanPink)" stroke-opacity="0.55" stroke-width="1.5"/>
+  </g>
+</svg>
