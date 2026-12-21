@@ -46,6 +46,12 @@ open_to:      High-impact AI/ML, Software Engineering & Full-Stack Internships /
 ```
 
 <div align="center">
+  <img src="./assets/timeline-3d.svg" width="100%" alt="Engineering Journey & Milestones" />
+</div>
+
+<br/>
+
+<div align="center">
   <img src="./assets/architecture-3d.svg" width="100%" alt="End-to-End 3D Engineering Architecture" />
 </div>
 
@@ -53,6 +59,12 @@ open_to:      High-impact AI/ML, Software Engineering & Full-Stack Internships /
 <img src="./assets/divider-pulse.svg" width="100%" alt="Divider" />
 
 ## 🚀 Flagship Projects
+
+<div align="center">
+  <img src="./assets/projects-showcase-3d.svg" width="100%" alt="Flagship 3D Project Showcase" />
+</div>
+
+<br/>
 
 | Project | Highlights & Impact | Stack | Link |
 | :--- | :--- | :--- | :---: |
@@ -117,9 +129,18 @@ open_to:      High-impact AI/ML, Software Engineering & Full-Stack Internships /
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-rainbow.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-gitblock.svg" />
-    <img alt="3D Contribution Graph" src="./profile-3d-contrib/profile-night-rainbow.svg" width="95%" />
+    <img alt="3D Contribution Graph" src="./profile-3d-contrib/profile-night-rainbow.svg" width="96%" />
   </picture>
 </div>
+
+<details>
+  <summary><b>🌃 View Alternate 3D Themes (Night View &amp; Animated Seasons)</b></summary>
+  <br/>
+  <div align="center">
+    <img src="./profile-3d-contrib/profile-night-view.svg" width="49%" alt="3D Night View" />
+    <img src="./profile-3d-contrib/profile-season-animate.svg" width="49%" alt="3D Animated Seasons" />
+  </div>
+</details>
 
 <br/>
 
@@ -127,7 +148,7 @@ open_to:      High-impact AI/ML, Software Engineering & Full-Stack Internships /
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bhargavatejagolla/bhargavatejagolla/output/github-contribution-grid-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bhargavatejagolla/bhargavatejagolla/output/github-contribution-grid-snake.svg" />
-    <img alt="Contribution Snake Animation" src="https://raw.githubusercontent.com/bhargavatejagolla/bhargavatejagolla/output/github-contribution-grid-snake.svg" width="95%" />
+    <img alt="Contribution Snake Animation" src="https://raw.githubusercontent.com/bhargavatejagolla/bhargavatejagolla/output/github-contribution-grid-snake.svg" width="96%" />
   </picture>
 </div>
 
@@ -142,16 +163,12 @@ open_to:      High-impact AI/ML, Software Engineering & Full-Stack Internships /
 
 <br/><br/>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=bhargavatejagolla&show_icons=true&hide_border=true&bg_color=050811&title_color=00E5FF&icon_color=FF2E93&text_color=C9D1D9&include_all_commits=true" alt="GitHub Stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhargavatejagolla&layout=compact&hide_border=true&bg_color=050811&title_color=00E5FF&text_color=C9D1D9&langs_count=8" alt="Top Languages" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=bhargavatejagolla&show_icons=true&hide_border=true&bg_color=050811&title_color=00E5FF&icon_color=FF2E93&text_color=E2E8F0&include_all_commits=true" alt="GitHub Stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhargavatejagolla&layout=compact&hide_border=true&bg_color=050811&title_color=00E5FF&text_color=E2E8F0&langs_count=8" alt="Top Languages" />
 
 <br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=bhargavatejagolla&hide_border=true&background=050811&stroke=1E293B&ring=00E5FF&fire=FF2E93&currStreakLabel=00E5FF&sideLabels=C9D1D9&dates=8B949E" alt="GitHub Streak" />
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=bhargavatejagolla&bg_color=050811&color=C9D1D9&line=00E5FF&point=FF2E93&area=true&hide_border=true&area_color=7C3AED" width="96%" alt="Activity Graph" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=bhargavatejagolla&hide_border=true&background=050811&stroke=1E293B&ring=00E5FF&fire=FF2E93&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=00E5FF&sideLabels=E2E8F0&dates=94A3B8" alt="GitHub Streak" />
 
 </div>
 
