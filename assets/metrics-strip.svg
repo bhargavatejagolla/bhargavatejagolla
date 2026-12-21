@@ -1,62 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 112" width="1200" height="112" fill="none">
-  <defs>
-    <linearGradient id="cardBg" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#0E172A"/>
-      <stop offset="100%" stop-color="#070B14"/>
-    </linearGradient>
-    <linearGradient id="accent1" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#00E5FF"/>
-      <stop offset="100%" stop-color="#3B82F6"/>
-    </linearGradient>
-    <linearGradient id="accent2" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#7C3AED"/>
-      <stop offset="100%" stop-color="#FF2E93"/>
-    </linearGradient>
-    <linearGradient id="accent3" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#00FFA3"/>
-      <stop offset="100%" stop-color="#00E5FF"/>
-    </linearGradient>
-  </defs>
-
-  <g font-family="Segoe UI, Ubuntu, -apple-system, BlinkMacSystemFont, sans-serif" text-anchor="middle">
-    <!-- Card 1 -->
-    <g transform="translate(8,8)">
-      <rect width="222" height="96" rx="14" fill="url(#cardBg)" stroke="#00E5FF" stroke-opacity="0.4" stroke-width="1.2"/>
-      <rect x="28" y="0" width="166" height="3" rx="1.5" fill="url(#accent1)"/>
-      <text x="111" y="48" font-size="34" font-weight="800" fill="#FFFFFF">58+</text>
-      <text x="111" y="74" font-size="11.5" font-weight="600" letter-spacing="1.6" fill="#00E5FF">GITHUB REPOS</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 104" width="1200" height="104" fill="none">
+  <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+    <g transform="translate(0,6)">
+      <rect width="228" height="92" rx="12" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+      <text x="114" y="45" font-size="30" font-weight="700" fill="#F0F6FC">58+</text>
+      <text x="114" y="70" font-size="11.5" font-weight="500" fill="#8B949E">Public Repositories</text>
     </g>
-
-    <!-- Card 2 -->
-    <g transform="translate(248,8)">
-      <rect width="222" height="96" rx="14" fill="url(#cardBg)" stroke="#7C3AED" stroke-opacity="0.45" stroke-width="1.2"/>
-      <rect x="28" y="0" width="166" height="3" rx="1.5" fill="url(#accent2)"/>
-      <text x="111" y="48" font-size="34" font-weight="800" fill="#FFFFFF">8.86</text>
-      <text x="111" y="74" font-size="11.5" font-weight="600" letter-spacing="1.6" fill="#C084FC">B.TECH CGPA</text>
+    <g transform="translate(243,6)">
+      <rect width="228" height="92" rx="12" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+      <text x="114" y="45" font-size="30" font-weight="700" fill="#F0F6FC">8.86</text>
+      <text x="114" y="70" font-size="11.5" font-weight="500" fill="#8B949E">B.Tech CGPA (CMRCET)</text>
     </g>
-
-    <!-- Card 3 -->
-    <g transform="translate(488,8)">
-      <rect width="222" height="96" rx="14" fill="url(#cardBg)" stroke="#00FFA3" stroke-opacity="0.4" stroke-width="1.2"/>
-      <rect x="28" y="0" width="166" height="3" rx="1.5" fill="url(#accent3)"/>
-      <text x="111" y="48" font-size="34" font-weight="800" fill="#FFFFFF">2nd</text>
-      <text x="111" y="74" font-size="11.5" font-weight="600" letter-spacing="1.4" fill="#00FFA3">RUNNER-UP · 150+ TEAMS</text>
+    <g transform="translate(486,6)">
+      <rect width="228" height="92" rx="12" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+      <text x="114" y="45" font-size="30" font-weight="700" fill="#3FB950">2nd</text>
+      <text x="114" y="70" font-size="11.5" font-weight="500" fill="#8B949E">Runner-Up · 150+ Teams</text>
     </g>
-
-    <!-- Card 4 -->
-    <g transform="translate(728,8)">
-      <rect width="222" height="96" rx="14" fill="url(#cardBg)" stroke="#FF2E93" stroke-opacity="0.45" stroke-width="1.2"/>
-      <rect x="28" y="0" width="166" height="3" rx="1.5" fill="url(#accent2)"/>
-      <text x="111" y="48" font-size="34" font-weight="800" fill="#FFFFFF">64+</text>
-      <text x="111" y="74" font-size="11.5" font-weight="600" letter-spacing="1.6" fill="#FF79C6">CERTIFICATIONS</text>
+    <g transform="translate(729,6)">
+      <rect width="228" height="92" rx="12" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+      <text x="114" y="45" font-size="30" font-weight="700" fill="#F0F6FC">64+</text>
+      <text x="114" y="70" font-size="11.5" font-weight="500" fill="#8B949E">Verified Certifications</text>
     </g>
-
-    <!-- Card 5 -->
-    <g transform="translate(968,8)">
-      <rect width="222" height="96" rx="14" fill="url(#cardBg)" stroke="#00E5FF" stroke-opacity="0.4" stroke-width="1.2"/>
-      <rect x="28" y="0" width="166" height="3" rx="1.5" fill="url(#accent1)"/>
-      <text x="111" y="48" font-size="34" font-weight="800" fill="#FFFFFF">96.8%</text>
-      <text x="111" y="74" font-size="11.5" font-weight="600" letter-spacing="1.3" fill="#00E5FF">MEDISENTRY HOLDOUT</text>
+    <g transform="translate(972,6)">
+      <rect width="228" height="92" rx="12" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+      <text x="114" y="45" font-size="30" font-weight="700" fill="#58A6FF">96.8%</text>
+      <text x="114" y="70" font-size="11.5" font-weight="500" fill="#8B949E">MediSentry 5-Seed Holdout</text>
     </g>
   </g>
 </svg>

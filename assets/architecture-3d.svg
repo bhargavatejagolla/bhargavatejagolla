@@ -1,79 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220" fill="none">
-  <defs>
-    <linearGradient id="panelBg" x1="0" y1="0" x2="1200" y2="220" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#060A14"/>
-      <stop offset="100%" stop-color="#0C1428"/>
-    </linearGradient>
-    <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#00E5FF"/>
-      <stop offset="50%" stop-color="#7C3AED"/>
-      <stop offset="100%" stop-color="#FF2E93"/>
-    </linearGradient>
-    <filter id="g" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="2.5" result="b"/>
-      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-  </defs>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 184" width="1200" height="184" fill="none">
+  <rect width="1200" height="184" rx="12" fill="#0D1117" stroke="#30363D" stroke-width="1"/>
 
-  <rect width="1200" height="220" rx="16" fill="url(#panelBg)" stroke="url(#beam)" stroke-opacity="0.45" stroke-width="1.3"/>
+  <!-- Subtle connector arrows -->
+  <g stroke="#30363D" stroke-width="1.5">
+    <line x1="278" y1="98" x2="322" y2="98"/>
+    <line x1="578" y1="98" x2="622" y2="98"/>
+    <line x1="878" y1="98" x2="922" y2="98"/>
+  </g>
+  <g fill="#484F58">
+    <polygon points="322,98 314,93 314,103"/>
+    <polygon points="622,98 614,93 614,103"/>
+    <polygon points="922,98 914,93 914,103"/>
+  </g>
 
-  <!-- Connecting energy rails -->
-  <line x1="255" y1="115" x2="345" y2="115" stroke="#00E5FF" stroke-opacity="0.5" stroke-width="2" stroke-dasharray="6 5"/>
-  <line x1="555" y1="115" x2="645" y2="115" stroke="#7C3AED" stroke-opacity="0.5" stroke-width="2" stroke-dasharray="6 5"/>
-  <line x1="855" y1="115" x2="945" y2="115" stroke="#FF2E93" stroke-opacity="0.5" stroke-width="2" stroke-dasharray="6 5"/>
+  <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+    <text x="600" y="30" font-size="11" font-weight="600" letter-spacing="1.8" fill="#6E7681">CORE ENGINEERING STACK</text>
 
-  <!-- Moving data packets -->
-  <circle cy="115" r="4" fill="#00E5FF" filter="url(#g)">
-    <animate attributeName="cx" values="255;345" dur="1.6s" repeatCount="indefinite"/>
-  </circle>
-  <circle cy="115" r="4" fill="#A855F7" filter="url(#g)">
-    <animate attributeName="cx" values="555;645" dur="1.6s" begin="0.4s" repeatCount="indefinite"/>
-  </circle>
-  <circle cy="115" r="4" fill="#FF2E93" filter="url(#g)">
-    <animate attributeName="cx" values="855;945" dur="1.6s" begin="0.8s" repeatCount="indefinite"/>
-  </circle>
-
-  <g font-family="Segoe UI, Ubuntu, -apple-system, BlinkMacSystemFont, sans-serif" text-anchor="middle">
-    <text x="600" y="34" font-size="13" font-weight="700" letter-spacing="2.8" fill="#B8E8FF">END-TO-END ENGINEERING ARCHITECTURE</text>
-
-    <!-- Pillar 1: Isometric Cube Icon + AI/ML -->
-    <g transform="translate(150,118)">
-      <rect x="-105" y="-62" width="210" height="128" rx="14" fill="#0B1325" stroke="#00E5FF" stroke-opacity="0.5" stroke-width="1.2"/>
-      <polygon points="0,-44 20,-32 0,-20 -20,-32" fill="#00E5FF" fill-opacity="0.35" stroke="#00E5FF" stroke-width="1.2"/>
-      <polygon points="-20,-32 0,-20 0,2 -20,-10" fill="#00E5FF" fill-opacity="0.18" stroke="#00E5FF" stroke-width="1"/>
-      <polygon points="20,-32 0,-20 0,2 20,-10" fill="#7C3AED" fill-opacity="0.3" stroke="#00E5FF" stroke-width="1"/>
-      <text x="0" y="28" font-size="14.5" font-weight="700" fill="#FFFFFF">AI / ML &amp; Vision</text>
-      <text x="0" y="48" font-size="11" fill="#93C5FD">PyTorch · YOLOv8/11 · LangGraph</text>
+    <g transform="translate(150,98)">
+      <rect x="-126" y="-48" width="252" height="96" rx="10" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+      <text y="-10" font-size="14" font-weight="600" fill="#F0F6FC">AI / ML &amp; Vision</text>
+      <text y="14" font-size="11.5" fill="#8B949E">PyTorch · scikit-learn · OpenCV</text>
+      <text y="32" font-size="11" fill="#6E7681">YOLOv8/11 · LangGraph · RAG</text>
     </g>
 
-    <!-- Pillar 2: 3D & Full-Stack -->
-    <g transform="translate(450,118)">
-      <rect x="-105" y="-62" width="210" height="128" rx="14" fill="#0B1325" stroke="#7C3AED" stroke-opacity="0.55" stroke-width="1.2"/>
-      <polygon points="0,-44 20,-32 0,-20 -20,-32" fill="#7C3AED" fill-opacity="0.4" stroke="#C084FC" stroke-width="1.2"/>
-      <polygon points="-20,-32 0,-20 0,2 -20,-10" fill="#3B82F6" fill-opacity="0.22" stroke="#C084FC" stroke-width="1"/>
-      <polygon points="20,-32 0,-20 0,2 20,-10" fill="#7C3AED" fill-opacity="0.3" stroke="#C084FC" stroke-width="1"/>
-      <text x="0" y="28" font-size="14.5" font-weight="700" fill="#FFFFFF">3D Web &amp; Mobile</text>
-      <text x="0" y="48" font-size="11" fill="#C4B5FD">Next.js 16 · Three.js · Expo</text>
+    <g transform="translate(450,98)">
+      <rect x="-126" y="-48" width="252" height="96" rx="10" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+      <text y="-10" font-size="14" font-weight="600" fill="#F0F6FC">Web, 3D &amp; Mobile</text>
+      <text y="14" font-size="11.5" fill="#8B949E">Next.js 16 · React 19 · Three.js</text>
+      <text y="32" font-size="11" fill="#6E7681">TypeScript · Tailwind · Expo</text>
     </g>
 
-    <!-- Pillar 3: Backend & Cloud -->
-    <g transform="translate(750,118)">
-      <rect x="-105" y="-62" width="210" height="128" rx="14" fill="#0B1325" stroke="#FF2E93" stroke-opacity="0.5" stroke-width="1.2"/>
-      <polygon points="0,-44 20,-32 0,-20 -20,-32" fill="#FF2E93" fill-opacity="0.35" stroke="#FF79C6" stroke-width="1.2"/>
-      <polygon points="-20,-32 0,-20 0,2 -20,-10" fill="#7C3AED" fill-opacity="0.24" stroke="#FF79C6" stroke-width="1"/>
-      <polygon points="20,-32 0,-20 0,2 20,-10" fill="#FF2E93" fill-opacity="0.28" stroke="#FF79C6" stroke-width="1"/>
-      <text x="0" y="28" font-size="14.5" font-weight="700" fill="#FFFFFF">APIs &amp; Cloud Ops</text>
-      <text x="0" y="48" font-size="11" fill="#F9A8D4">FastAPI · Docker · Kubernetes</text>
+    <g transform="translate(750,98)">
+      <rect x="-126" y="-48" width="252" height="96" rx="10" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+      <text y="-10" font-size="14" font-weight="600" fill="#F0F6FC">Backend &amp; Cloud</text>
+      <text y="14" font-size="11.5" fill="#8B949E">FastAPI · Node.js · Hono</text>
+      <text y="32" font-size="11" fill="#6E7681">Docker · Kubernetes · Celery</text>
     </g>
 
-    <!-- Pillar 4: Data & Security -->
-    <g transform="translate(1050,118)">
-      <rect x="-105" y="-62" width="210" height="128" rx="14" fill="#0B1325" stroke="#00FFA3" stroke-opacity="0.5" stroke-width="1.2"/>
-      <polygon points="0,-44 20,-32 0,-20 -20,-32" fill="#00FFA3" fill-opacity="0.35" stroke="#00FFA3" stroke-width="1.2"/>
-      <polygon points="-20,-32 0,-20 0,2 -20,-10" fill="#00E5FF" fill-opacity="0.2" stroke="#00FFA3" stroke-width="1"/>
-      <polygon points="20,-32 0,-20 0,2 20,-10" fill="#00FFA3" fill-opacity="0.28" stroke="#00FFA3" stroke-width="1"/>
-      <text x="0" y="28" font-size="14.5" font-weight="700" fill="#FFFFFF">Data, RLS &amp; Web3</text>
-      <text x="0" y="48" font-size="11" fill="#6EE7B7">Postgres · pgvector · Algorand</text>
+    <g transform="translate(1050,98)">
+      <rect x="-126" y="-48" width="252" height="96" rx="10" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+      <text y="-10" font-size="14" font-weight="600" fill="#F0F6FC">Data, Security &amp; Web3</text>
+      <text y="14" font-size="11.5" fill="#8B949E">PostgreSQL · Supabase · Redis</text>
+      <text y="32" font-size="11" fill="#6E7681">pgvector · PostGIS · Algorand</text>
     </g>
   </g>
 </svg>

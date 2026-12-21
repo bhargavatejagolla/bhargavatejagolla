@@ -1,135 +1,59 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 264" width="1200" height="264" fill="none">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="264" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#050811"/>
-      <stop offset="100%" stop-color="#0B1325"/>
-    </linearGradient>
-    <linearGradient id="c1" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#00E5FF"/>
-      <stop offset="100%" stop-color="#3B82F6"/>
-    </linearGradient>
-    <linearGradient id="c2" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#7C3AED"/>
-      <stop offset="100%" stop-color="#FF2E93"/>
-    </linearGradient>
-    <linearGradient id="c3" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#00FFA3"/>
-      <stop offset="100%" stop-color="#00E5FF"/>
-    </linearGradient>
-    <linearGradient id="c4" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#F59E0B"/>
-      <stop offset="100%" stop-color="#FF2E93"/>
-    </linearGradient>
-    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="2.5" result="b"/>
-      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-  </defs>
-
-  <g font-family="Segoe UI, Ubuntu, -apple-system, BlinkMacSystemFont, sans-serif">
-    <!-- Card 1: AETHRIZ AI -->
-    <g transform="translate(8,10)">
-      <rect width="282" height="244" rx="16" fill="url(#bg)" stroke="url(#c1)" stroke-opacity="0.65" stroke-width="1.4"/>
-      <rect x="0" y="0" width="282" height="4" rx="2" fill="url(#c1)"/>
-      <!-- Live status dot -->
-      <circle cx="24" cy="28" r="4" fill="#00FFA3" filter="url(#glow)">
-        <animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite"/>
-      </circle>
-      <text x="36" y="32" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#00FFA3">LIVE · VERCEL</text>
-      <!-- Mini 3D Wireframe Sphere/Atlas -->
-      <g transform="translate(232,58)" opacity="0.9">
-        <circle cx="0" cy="0" r="24" stroke="#00E5FF" stroke-opacity="0.55" stroke-width="1.2"/>
-        <ellipse cx="0" cy="0" rx="24" ry="9" stroke="#00E5FF" stroke-opacity="0.5" stroke-width="1">
-          <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="14s" repeatCount="indefinite"/>
-        </ellipse>
-        <ellipse cx="0" cy="0" rx="9" ry="24" stroke="#3B82F6" stroke-opacity="0.55" stroke-width="1">
-          <animateTransform attributeName="transform" type="rotate" from="0" to="-360" dur="12s" repeatCount="indefinite"/>
-        </ellipse>
-        <circle cx="0" cy="0" r="4" fill="#00E5FF" filter="url(#glow)"/>
-      </g>
-      <text x="20" y="72" font-size="22" font-weight="800" fill="#FFFFFF">Aethriz AI</text>
-      <text x="20" y="96" font-size="12" fill="#93C5FD">Bio-Health AI &amp; 3D Anatomy</text>
-      <line x1="20" y1="112" x2="262" y2="112" stroke="#1E293B" stroke-width="1"/>
-      <text x="20" y="138" font-size="12" fill="#CBD5E1">• Dual Male/Female 3D Atlas</text>
-      <text x="20" y="160" font-size="12" fill="#CBD5E1">• 3,000+ &amp; 2,234 streamed meshes</text>
-      <text x="20" y="182" font-size="12" fill="#CBD5E1">• 26 languages · WebRTC video</text>
-      <rect x="20" y="202" width="122" height="24" rx="6" fill="#0F2942" stroke="#00E5FF" stroke-opacity="0.4"/>
-      <text x="81" y="218" font-size="10.5" font-weight="600" fill="#00E5FF" text-anchor="middle">NEXT 16 · THREE.JS</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 228" width="1200" height="228" fill="none">
+  <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">
+    <!-- Card 1 -->
+    <g transform="translate(0,6)">
+      <rect width="286" height="216" rx="12" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+      <circle cx="24" cy="28" r="4" fill="#3FB950"/>
+      <text x="36" y="32" font-size="11" font-weight="600" fill="#3FB950">LIVE ON VERCEL</text>
+      <text x="20" y="68" font-size="21" font-weight="700" fill="#F0F6FC">Aethriz AI</text>
+      <text x="20" y="90" font-size="12.5" fill="#8B949E">Bio-Health &amp; 3D Anatomy</text>
+      <line x1="20" y1="106" x2="266" y2="106" stroke="#21262D" stroke-width="1"/>
+      <text x="20" y="132" font-size="12" fill="#C9D1D9">Dual 3D male/female atlases</text>
+      <text x="20" y="154" font-size="12" fill="#C9D1D9">3,000+ &amp; 2,234 streamed meshes</text>
+      <text x="20" y="176" font-size="12" fill="#C9D1D9">26 languages · WebRTC calls</text>
+      <text x="20" y="200" font-size="10.5" font-weight="600" fill="#6E7681">NEXT.JS 16 · THREE.JS · SUPABASE</text>
     </g>
 
-    <!-- Card 2: MEDISENTRY -->
-    <g transform="translate(308,10)">
-      <rect width="282" height="244" rx="16" fill="url(#bg)" stroke="url(#c2)" stroke-opacity="0.65" stroke-width="1.4"/>
-      <rect x="0" y="0" width="282" height="4" rx="2" fill="url(#c2)"/>
-      <circle cx="24" cy="28" r="4" fill="#C084FC" filter="url(#glow)">
-        <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>
-      </circle>
-      <text x="36" y="32" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#C084FC">ZENITH '26 · HC-04</text>
-      <!-- Mini 3D Hex Shield -->
-      <g transform="translate(232,58)">
-        <polygon points="0,-24 21,-12 21,12 0,24 -21,12 -21,-12" fill="#7C3AED" fill-opacity="0.2" stroke="#C084FC" stroke-width="1.3">
-          <animateTransform attributeName="transform" type="rotate" values="-8;8;-8" dur="5s" repeatCount="indefinite"/>
-        </polygon>
-        <circle cx="0" cy="0" r="5" fill="#FF2E93" filter="url(#glow)"/>
-      </g>
-      <text x="20" y="72" font-size="22" font-weight="800" fill="#FFFFFF">MediSentry</text>
-      <text x="20" y="96" font-size="12" fill="#D8B4FE">Neuro-Symbolic Drug Safety</text>
-      <line x1="20" y1="112" x2="262" y2="112" stroke="#1E293B" stroke-width="1"/>
-      <text x="20" y="138" font-size="12" fill="#CBD5E1">• 0.9675 ± 0.0136 5-seed holdout</text>
-      <text x="20" y="160" font-size="12" fill="#CBD5E1">• 0.9893 unseen ML resolution</text>
-      <text x="20" y="182" font-size="12" fill="#CBD5E1">• 4 RBAC portals · Postgres RLS</text>
-      <rect x="20" y="202" width="136" height="24" rx="6" fill="#241438" stroke="#C084FC" stroke-opacity="0.45"/>
-      <text x="88" y="218" font-size="10.5" font-weight="600" fill="#D8B4FE" text-anchor="middle">FASTAPI · SCIKIT-LEARN</text>
+    <!-- Card 2 -->
+    <g transform="translate(304,6)">
+      <rect width="286" height="216" rx="12" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+      <circle cx="24" cy="28" r="4" fill="#58A6FF"/>
+      <text x="36" y="32" font-size="11" font-weight="600" fill="#58A6FF">ZENITH '26 · HC-04</text>
+      <text x="20" y="68" font-size="21" font-weight="700" fill="#F0F6FC">MediSentry</text>
+      <text x="20" y="90" font-size="12.5" fill="#8B949E">Neuro-Symbolic Drug Safety</text>
+      <line x1="20" y1="106" x2="266" y2="106" stroke="#21262D" stroke-width="1"/>
+      <text x="20" y="132" font-size="12" fill="#C9D1D9">0.9675 ± 0.0136 5-seed holdout</text>
+      <text x="20" y="154" font-size="12" fill="#C9D1D9">0.9893 unseen ML resolution</text>
+      <text x="20" y="176" font-size="12" fill="#C9D1D9">4 RBAC portals · Postgres RLS</text>
+      <text x="20" y="200" font-size="10.5" font-weight="600" fill="#6E7681">FASTAPI · SCIKIT-LEARN · NEXT.JS</text>
     </g>
 
-    <!-- Card 3: LAMINAR -->
-    <g transform="translate(608,10)">
-      <rect width="282" height="244" rx="16" fill="url(#bg)" stroke="url(#c3)" stroke-opacity="0.65" stroke-width="1.4"/>
-      <rect x="0" y="0" width="282" height="4" rx="2" fill="url(#c3)"/>
-      <circle cx="24" cy="28" r="4" fill="#00E5FF" filter="url(#glow)">
-        <animate attributeName="opacity" values="1;0.35;1" dur="1.9s" repeatCount="indefinite"/>
-      </circle>
-      <text x="36" y="32" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#00E5FF">SMART-CITY OS</text>
-      <!-- Mini Radar Sweep -->
-      <g transform="translate(232,58)">
-        <circle cx="0" cy="0" r="22" stroke="#00FFA3" stroke-opacity="0.4" stroke-width="1"/>
-        <circle cx="0" cy="0" r="12" stroke="#00E5FF" stroke-opacity="0.45" stroke-width="1"/>
-        <line x1="0" y1="0" x2="22" y2="0" stroke="#00FFA3" stroke-width="1.8" filter="url(#glow)">
-          <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="3.5s" repeatCount="indefinite"/>
-        </line>
-      </g>
-      <text x="20" y="72" font-size="22" font-weight="800" fill="#FFFFFF">Laminar</text>
-      <text x="20" y="96" font-size="12" fill="#6EE7B7">Autonomous Vision Intelligence</text>
-      <line x1="20" y1="112" x2="262" y2="112" stroke="#1E293B" stroke-width="1"/>
-      <text x="20" y="138" font-size="12" fill="#CBD5E1">• Multi-stream YOLOv8/11 CV</text>
-      <text x="20" y="160" font-size="12" fill="#CBD5E1">• Green Wave &amp; Flood Intel</text>
-      <text x="20" y="182" font-size="12" fill="#CBD5E1">• EVM Resonance &amp; AEGIS SOS</text>
-      <rect x="20" y="202" width="128" height="24" rx="6" fill="#092B29" stroke="#00FFA3" stroke-opacity="0.45"/>
-      <text x="84" y="218" font-size="10.5" font-weight="600" fill="#6EE7B7" text-anchor="middle">YOLO · R3F · OPENCV</text>
+    <!-- Card 3 -->
+    <g transform="translate(608,6)">
+      <rect width="286" height="216" rx="12" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+      <circle cx="24" cy="28" r="4" fill="#D29922"/>
+      <text x="36" y="32" font-size="11" font-weight="600" fill="#D29922">COMPUTER VISION</text>
+      <text x="20" y="68" font-size="21" font-weight="700" fill="#F0F6FC">Laminar</text>
+      <text x="20" y="90" font-size="12.5" fill="#8B949E">Smart-City AI Platform</text>
+      <line x1="20" y1="106" x2="266" y2="106" stroke="#21262D" stroke-width="1"/>
+      <text x="20" y="132" font-size="12" fill="#C9D1D9">Multi-stream YOLOv8/11 pipeline</text>
+      <text x="20" y="154" font-size="12" fill="#C9D1D9">Green Wave &amp; Flood Intelligence</text>
+      <text x="20" y="176" font-size="12" fill="#C9D1D9">EVM resonance &amp; AEGIS protocol</text>
+      <text x="20" y="200" font-size="10.5" font-weight="600" fill="#6E7681">FASTAPI · OPENCV · R3F</text>
     </g>
 
-    <!-- Card 4: KAIROS -->
-    <g transform="translate(908,10)">
-      <rect width="282" height="244" rx="16" fill="url(#bg)" stroke="url(#c4)" stroke-opacity="0.65" stroke-width="1.4"/>
-      <rect x="0" y="0" width="282" height="4" rx="2" fill="url(#c4)"/>
-      <circle cx="24" cy="28" r="4" fill="#FBBF24" filter="url(#glow)">
-        <animate attributeName="opacity" values="1;0.35;1" dur="2.1s" repeatCount="indefinite"/>
-      </circle>
-      <text x="36" y="32" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#FBBF24">CLOUD · K8S SRE</text>
-      <!-- Mini K8s Cube Cluster -->
-      <g transform="translate(232,58)">
-        <polygon points="0,-20 18,-10 0,0 -18,-10" fill="#F59E0B" fill-opacity="0.35" stroke="#FBBF24" stroke-width="1.1"/>
-        <polygon points="-18,-10 0,0 0,18 -18,8" fill="#FF2E93" fill-opacity="0.22" stroke="#FBBF24" stroke-width="1"/>
-        <polygon points="18,-10 0,0 0,18 18,8" fill="#F59E0B" fill-opacity="0.25" stroke="#FBBF24" stroke-width="1"/>
-      </g>
-      <text x="20" y="72" font-size="22" font-weight="800" fill="#FFFFFF">Kairos</text>
-      <text x="20" y="96" font-size="12" fill="#FCD34D">Autonomous AI Incident SRE</text>
-      <line x1="20" y1="112" x2="262" y2="112" stroke="#1E293B" stroke-width="1"/>
-      <text x="20" y="138" font-size="12" fill="#CBD5E1">• Groq Llama 3 RCA synthesis</text>
-      <text x="20" y="160" font-size="12" fill="#CBD5E1">• pgvector incident memory</text>
-      <text x="20" y="182" font-size="12" fill="#CBD5E1">• Celery/Redis · K8s HPA + CI</text>
-      <rect x="20" y="202" width="136" height="24" rx="6" fill="#2A1D0D" stroke="#F59E0B" stroke-opacity="0.45"/>
-      <text x="88" y="218" font-size="10.5" font-weight="600" fill="#FCD34D" text-anchor="middle">PGVECTOR · K8S · CELERY</text>
+    <!-- Card 4 -->
+    <g transform="translate(912,6)">
+      <rect width="286" height="216" rx="12" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+      <circle cx="24" cy="28" r="4" fill="#8B949E"/>
+      <text x="36" y="32" font-size="11" font-weight="600" fill="#8B949E">CLOUD &amp; DEVOPS</text>
+      <text x="20" y="68" font-size="21" font-weight="700" fill="#F0F6FC">Kairos</text>
+      <text x="20" y="90" font-size="12.5" fill="#8B949E">Autonomous AI Incident SRE</text>
+      <line x1="20" y1="106" x2="266" y2="106" stroke="#21262D" stroke-width="1"/>
+      <text x="20" y="132" font-size="12" fill="#C9D1D9">Groq Llama 3 root-cause analysis</text>
+      <text x="20" y="154" font-size="12" fill="#C9D1D9">pgvector incident memory store</text>
+      <text x="20" y="176" font-size="12" fill="#C9D1D9">Celery/Redis · K8s HPA + CI/CD</text>
+      <text x="20" y="200" font-size="10.5" font-weight="600" fill="#6E7681">FASTAPI · PGVECTOR · KUBERNETES</text>
     </g>
   </g>
 </svg>
